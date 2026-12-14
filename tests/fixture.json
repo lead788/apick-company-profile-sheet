@@ -1,0 +1,45 @@
+{
+  "sampleKind": "csv",
+  "sampleFile": "sample.csv",
+  "column": "고유번호",
+  "sampleCsv": "고유번호,메모\r\n00126380,행1\r\n",
+  "sampleValues": [
+    "00126380"
+  ],
+  "sampleOptions": {},
+  "mock": {
+    "/rest/dart_company": {
+      "company": {
+        "corp_name": "예시전자",
+        "ceo_nm": "홍길동",
+        "est_dt": "19690113",
+        "acc_mt": "12",
+        "hm_url": "www.example.com",
+        "induty_code": "264"
+      },
+      "cost": 30
+    }
+  },
+  "expect": {
+    "회사명": "예시전자",
+    "설립일": "1969-01-13"
+  },
+  "expectedRows": [
+    {
+      "입력값": "00126380",
+      "회사명": "예시전자",
+      "대표": "홍길동",
+      "설립일": "1969-01-13",
+      "결산월": "12",
+      "홈페이지": "www.example.com",
+      "업종코드": "264",
+      "처리상태": "완료"
+    }
+  ],
+  "expectedEndpoints": [
+    "/rest/dart_company"
+  ],
+  "expectedFirstParams": {
+    "corpCode": "00126380"
+  }
+}

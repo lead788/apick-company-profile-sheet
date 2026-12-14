@@ -1,0 +1,70 @@
+{
+  "id": "apick-company-profile-sheet",
+  "bin": "company-profile-sheet",
+  "title": "상장사 기업 개요 시트",
+  "description": "고유번호 목록으로 기업 개요(대표·설립일·업종·홈페이지)를 모아 한 시트로 만듭니다.",
+  "usage": "<파일.csv|값...>",
+  "input": {
+    "type": "csv",
+    "column": "고유번호",
+    "alias": [
+      "corp_code"
+    ],
+    "normalize": "trim"
+  },
+  "options": [],
+  "steps": [
+    {
+      "id": "main",
+      "endpoint": "/rest/dart_company",
+      "params": {
+        "corpCode": "{input}"
+      }
+    }
+  ],
+  "columns": [
+    {
+      "name": "회사명",
+      "path": [
+        "corp_name",
+        "corpName"
+      ]
+    },
+    {
+      "name": "대표",
+      "path": [
+        "ceo_nm",
+        "ceoNm"
+      ]
+    },
+    {
+      "name": "설립일",
+      "path": [
+        "est_dt",
+        "estDt"
+      ],
+      "fmt": "date"
+    },
+    {
+      "name": "결산월",
+      "path": [
+        "acc_mt",
+        "accMt"
+      ]
+    },
+    {
+      "name": "홈페이지",
+      "path": [
+        "hm_url",
+        "hmUrl"
+      ]
+    },
+    {
+      "name": "업종코드",
+      "path": [
+        "induty_code",
+        "indutyCode"
+      ]
+    }
+  ]
+}
