@@ -10,27 +10,32 @@
   "mock": {
     "/rest/dart_company": {
       "company": {
-        "corp_name": "예시전자",
-        "ceo_nm": "홍길동",
-        "est_dt": "19690113",
-        "acc_mt": "12",
-        "hm_url": "www.example.com",
-        "induty_code": "264"
+        "name": "예시전자(주)",
+        "ceo": "홍길동",
+        "established_at": "19690113",
+        "listing": "상장",
+        "stock_code": "005930",
+        "homepage": "www.example.com",
+        "industry_code": "264"
+      },
+      "recent_events": {
+        "total": 3
       },
       "cost": 30
     }
   },
   "expect": {
-    "회사명": "예시전자",
+    "회사명": "예시전자(주)",
     "설립일": "1969-01-13"
   },
   "expectedRows": [
     {
       "입력값": "00126380",
-      "회사명": "예시전자",
+      "회사명": "예시전자(주)",
       "대표": "홍길동",
       "설립일": "1969-01-13",
-      "결산월": "12",
+      "상장구분": "상장",
+      "종목코드": "005930",
       "홈페이지": "www.example.com",
       "업종코드": "264",
       "처리상태": "완료"

@@ -26,44 +26,44 @@
     {
       "name": "회사명",
       "path": [
-        "corp_name",
-        "corpName"
+        "company.name"
       ]
     },
     {
       "name": "대표",
       "path": [
-        "ceo_nm",
-        "ceoNm"
+        "company.ceo"
       ]
     },
     {
       "name": "설립일",
       "path": [
-        "est_dt",
-        "estDt"
+        "company.established_at"
       ],
       "fmt": "date"
     },
     {
-      "name": "결산월",
+      "name": "상장구분",
       "path": [
-        "acc_mt",
-        "accMt"
+        "company.listing"
+      ]
+    },
+    {
+      "name": "종목코드",
+      "path": [
+        "company.stock_code"
       ]
     },
     {
       "name": "홈페이지",
       "path": [
-        "hm_url",
-        "hmUrl"
+        "company.homepage"
       ]
     },
     {
       "name": "업종코드",
       "path": [
-        "induty_code",
-        "indutyCode"
+        "company.industry_code"
       ]
     }
   ]
